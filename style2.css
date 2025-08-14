@@ -1,0 +1,15 @@
+.joy{
+    height: 300px;
+}
+.row{
+    margin-bottom: 1rem;
+}
+
+.container{
+    margin-top: 3px;
+}
+
+li:hover{
+    border-bottom: 3px solid black;
+
+}
